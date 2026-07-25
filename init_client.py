@@ -110,12 +110,3 @@ def init_api(config:Config) -> Garmin | None:
             print(f"Login successful! Tokens saved to: {config.tokenstore}")
 
             return garmin
-
-
-def main():
-    config = Config()
-    garmin = init_api(config)
-    print("Garmin API initialized successfully!" if garmin else "Failed to initialize Garmin API.")
-
-if __name__ == "__main__":
-    main()

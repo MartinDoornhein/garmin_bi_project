@@ -23,3 +23,7 @@ rad.json
 TestResults.xml
 .env
 python-garminconnect/
+.venv
+.env
+.python-version
+.vscode
